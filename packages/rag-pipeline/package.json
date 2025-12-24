@@ -1,0 +1,73 @@
+{
+  "name": "@midday/rag-pipeline",
+  "version": "0.1.0",
+  "description": "Production-ready RAG pipeline for document processing, embeddings, and AI extraction",
+  "main": "./dist/index.js",
+  "module": "./dist/index.mjs",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.mjs",
+      "require": "./dist/index.js"
+    },
+    "./loaders": {
+      "types": "./dist/loaders/index.d.ts",
+      "import": "./dist/loaders/index.mjs",
+      "require": "./dist/loaders/index.js"
+    },
+    "./embeddings": {
+      "types": "./dist/embeddings/index.d.ts",
+      "import": "./dist/embeddings/index.mjs",
+      "require": "./dist/embeddings/index.js"
+    },
+    "./classifier": {
+      "types": "./dist/classifier/index.d.ts",
+      "import": "./dist/classifier/index.mjs",
+      "require": "./dist/classifier/index.js"
+    },
+    "./extractors": {
+      "types": "./dist/extractors/index.d.ts",
+      "import": "./dist/extractors/index.mjs",
+      "require": "./dist/extractors/index.js"
+    }
+  },
+  "scripts": {
+    "build": "tsup",
+    "dev": "tsup --watch",
+    "type-check": "tsc --noEmit"
+  },
+  "keywords": [
+    "rag",
+    "document-processing",
+    "embeddings",
+    "ai",
+    "llm",
+    "extraction",
+    "ocr",
+    "pdf",
+    "classification"
+  ],
+  "dependencies": {
+    "@ai-sdk/google": "^1.0.10",
+    "@ai-sdk/mistral": "^1.0.6",
+    "@ai-sdk/openai": "^1.0.8",
+    "@langchain/community": "^0.3.28",
+    "@langchain/textsplitters": "^0.1.0",
+    "@sindresorhus/slugify": "^2.2.1",
+    "ai": "^4.0.60",
+    "heic-convert": "^2.1.0",
+    "officeparser": "^4.1.1",
+    "pdf-parse": "^1.1.1",
+    "sharp": "^0.33.5",
+    "zod": "^4.0.0-beta.2"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.2",
+    "tsup": "^8.3.5",
+    "typescript": "^5.7.2"
+  },
+  "peerDependencies": {
+    "zod": "^4.0.0-beta.2"
+  }
+}
